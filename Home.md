@@ -11,7 +11,7 @@
 
 ## std::vector<Node*> mNode
 グラフの点のポインタのリストです。  
-C++11以降なら'for (auto node : mNode)'のように一つ一つの要素に対してループ処理を書くことができます。
+C++11以降なら`for (auto node : mNode)`のように一つ一つの要素に対してループ処理を書くことができます。
 
 ## std::vector<Edge*> mEdge
 グラフの辺のポインタのリストです。
