@@ -28,7 +28,7 @@ Runボタンの横に引数strに指定された文字列を表示します。
 int id = mNode[0]->GetId(); // 0番目のidを返す
 ```
 
-##Get~系
+## Get~系
 
 ### int GetId()
 点の識別番号を返します。  
@@ -73,7 +73,7 @@ int id = mNode[0]->GetId(); // 0番目のidを返す
 # Edgeクラス
 線のクラスです。
 
-##Get~系
+## Get~系
 
 ### int GetId()
 線の識別番号を返します。  
